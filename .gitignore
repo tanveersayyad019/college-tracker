@@ -1,0 +1,22 @@
+node_modules
+dist
+.DS_Store
+*.local
+
+# ---------------------------------------------------------------------------
+# PERSONAL DATA — deliberately never committed.
+#
+# data/ holds your own college list: tiers (which schools you rate as
+# safeties), intended major, and which schools you've written essays for.
+# That is private admissions strategy, not app code. The app itself never
+# imports anything from data/ — it's input for tools/import-sheet.mjs only,
+# so excluding it does not affect the built site.
+#
+# To publish a shareable sample instead, put an anonymised file at
+# public/sample-data.json (see README).
+#
+# NOTE the leading slash: it anchors this to the repo root. A bare "data/"
+# would also match src/data/, silently excluding schema.js, csv.js and
+# storage.js — the published repo would then fail to build.
+# ---------------------------------------------------------------------------
+/data/
